@@ -1,0 +1,13 @@
+directories:
+  output: dist
+  buildResources: build
+appId: com.yordanowz.camstudio
+productName: YORDANOWZ CAM STUDIO
+files:
+  - filter:
+      - main.js
+      - index.html
+      - build/icon.png
+win:
+  icon: build/icon.png
+electronVersion: 45.5.0
